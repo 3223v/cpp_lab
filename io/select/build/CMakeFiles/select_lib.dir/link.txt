@@ -1,0 +1,2 @@
+/usr/bin/ar qc libselect_lib.a CMakeFiles/select_lib.dir/src/selector.cpp.o
+/usr/bin/ranlib libselect_lib.a

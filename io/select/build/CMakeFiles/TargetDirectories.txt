@@ -1,0 +1,6 @@
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/select_lib.dir
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/tcp_echo_server.dir
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/test_selector.dir
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/test.dir
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/edit_cache.dir
+/Users/pingze/Desktop/workspace/none/cpp_lab/io/select/build/CMakeFiles/rebuild_cache.dir
